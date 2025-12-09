@@ -1,85 +1,62 @@
-# Next.js Creative Portfolio Tutorial: Build Amazing Portfolio Website with Next.js, Three.js, and Tailwind CSS 🔥
+# Divyanshu Singh - Portfolio
 
-![GitHub stars](https://img.shields.io/github/stars/codebucks27/Next.js-Creative-Portfolio-Website?style=social&logo=ApacheSpark&label=Stars)&nbsp;&nbsp;
-![GitHub forks](https://img.shields.io/github/forks/codebucks27/Next.js-Creative-Portfolio-Website?style=social&logo=KashFlow&maxAge=3600)&nbsp;&nbsp;
-![Github Followers](https://img.shields.io/github/followers/codebucks27.svg?style=social&label=Follow)&nbsp;&nbsp;<br />
+A modern, dark-themed portfolio website showcasing my work as a Technical Consultant & AI/ML Engineer.
 
-This repository contains **final code** for Next.js Creative Portfolio website built using Next.js and Three.js. <br />
+![GitHub stars](https://img.shields.io/github/stars/divyanshusingh5/portfolio?style=social&logo=ApacheSpark&label=Stars)&nbsp;&nbsp;
 
-For Demo checkout following link👇: <br />
-[Nextjs Creative Portfolio Website Demo](https://next-js-creative-portfolio-website.vercel.app/) <br />
+## Features
 
----
-✨ Checkout my brand new Saas application -> [AI Headshot Generator](https://www.smartheadshots.ai)
+- **AI Chatbot**: Interactive AI assistant trained on my resume data
+- **Dark Space/Jungle Theme**: Immersive atmosphere with subtle particle animations
+- **Responsive Design**: Works perfectly on all devices
+- **Tab Navigation**: Easy navigation between Overview, Experience, Skills, and AI Assistant
+- **GitHub Integration**: Live stats and project showcases
+- **Working Contact Form**: Direct contact functionality with mailto integration
 
----
+## Tech Stack
 
-Starter Code Files👇: <br />
-➡ Link 💚: [Nextjs Creative Portfolio Website Starter Code](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files) <br />
-<!--- ➡ Link 2💚(If you want to support): [Nextjs Creative Portfolio Website Final Code](https://codebucks.gumroad.com/l/ypzlu) <br /> --->
+- Next.js 14
+- React
+- Tailwind CSS
+- Framer Motion
+- React Hot Toast
+- Three.js
 
-If you want to learn how to create it please follow below tutorial👇: <br />
-➡ Tutorial Link 💚: [Personal Portfolio Website with Next.js, Three.js & Tailwind CSS Tutorial](https://youtu.be/T5t46vuW8fo) 
-[![YouTube Video Views](https://img.shields.io/youtube/views/T5t46vuW8fo
-)](https://youtu.be/T5t46vuW8fo) <br />
+## About Me
 
-💚 Checkout my personal website [DevDreaming](https://devdreaming.com) <br />
+**Technical Consultant at ValueLabs** specializing in:
+- AI/ML Engineering & LLM Applications
+- Full-Stack Development
+- Big Data Analytics (Snowflake, PySpark, Kafka)
+- Production ML Pipelines
 
----
-# ⭐DO NOT FORGET TO STAR THIS REPO⭐
----
+**Education**: Graduated 2025 | B.Tech in Computer Science (Big Data Analytics) | SRM University, AP | 9.1 CGPA
 
-## Images of The Portfolio Website:
+**Achievements**:
+- 3x National Hackathon Winner
+- Amazon ML Summer School Graduate
+- Board Member at Next Tech Lab & Syndicate McCarthy Lab
 
-#### Home
-![Nextjs Creative Portfolio Website](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/Home-desktop.png)
+## Contact
 
-#### About
-![Nextjs Creative Portfolio Website About Page](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/About-desktop-full.png)
+- **Email**: singhdivyanshu105@gmail.com
+- **Phone**: +91-9005352087
+- **GitHub**: [divyanshusingh5](https://github.com/divyanshusingh5)
+- **LinkedIn**: [divyanshu-singh](https://linkedin.com/in/divyanshu-singh-5ab492221)
 
-#### Projects
-![Next.js Creative Portfolio Website Projects Page](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/Projects-desktop.png)
+## Resources & Credits
 
-#### Contact
-![Next.js Creative Portfolio Website Contact Page](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/Contact-desktop.png)
+#### 3D Models & Assets
+- Original template by [CodeBucks](https://github.com/codebucks27/Next.js-Creative-Portfolio-Website)
+- 3D Models from Sketchfab (Creative Commons Attribution License)
 
-#### Mobile Version
-![Next.js Creative Portfolio Website Contact Page](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/Home-mobile.png)
-![Next.js Creative Portfolio Website Contact Page](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/About-mobile.png)
-![Next.js Creative Portfolio Website Contact Page](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/Projects-mobile.png)
-![Next.js Creative Portfolio Website Contact Page](https://github.com/codebucks27/Nextjs-Creative-Portfolio-Starter-Code-Files/blob/main/website%20images/Contact-mobile.png)
-
-## Resources Used in This Project
-
-#### 3D Models
-
-- ["Tim Mckee - Boy Wizard"](https://skfb.ly/6YATu) by [elbertwithane is licensed under Creative Commons Attribution ](http://creativecommons.org/licenses/by/4.0/).
-- ["Stylized wizard hat"](https://skfb.ly/ozxOQ) by [Enkarra is licensed under Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
-- ["Wizard Staff"](https://skfb.ly/6QYZw) by [Toymancer Studio is licensed under Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
-
-#### AI Images
-
-- Created with the help of [Playground AI](https://playgroundai.com/)
-
-#### Github Stats & Details
-
+#### Development Tools
 - [Github ReadMe Stats](https://github.com/anuraghazra/github-readme-stats)
 - [Skills Icons](https://github.com/tandpfun/skill-icons)
 - [Github Readme Streak Stats](https://github.com/denvercoder1/github-readme-streak-stats)
-
-#### Development Resources
-
-- Fonts from [Google Fonts](https://fonts.google.com/) <br />
-- Icons from [Lucide Icons](https://lucide.dev/) <br />
-- Notifications from [Sonner](https://sonner.emilkowal.ski/) <br />
-- Form created using [react-hook-form](https://react-hook-form.com/) <br />
-- Animations using [framer-motion](https://www.framer.com/motion/) <br />
-- Emails using [Emailjs](https://www.emailjs.com/) <br />
-- Convert 3d models to JSX using [Gltf JSX](https://github.com/pmndrs/gltfjsx)
-
-#### Audio 
-
-- Music by <a href="https://pixabay.com/users/shidenbeatsmusic-25676252/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=20772">Shiden Beats Music</a> from <a href="https://pixabay.com/music//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=20772">Pixabay</a>
+- Fonts from [Google Fonts](https://fonts.google.com/)
+- Icons from [Lucide Icons](https://lucide.dev/)
+- Animations using [Framer Motion](https://www.framer.com/motion/)
 
 ---
 
