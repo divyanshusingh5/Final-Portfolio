@@ -4,11 +4,17 @@
 
 @layer base {
   :root {
-    --background: 27 27 27;
-    --foreground: 225 225 225;
-    --muted: 115 115 115;
-    --accent: 254 254 91;
-    /* hex value of rgb(254,254,91) color is  #FEFE5B  */
+    --background: 10 10 15;
+    --foreground: 240 240 245;
+    --muted: 80 80 90;
+    --accent: 0 255 136;
+    /* Much darker background (almost black), brighter foreground, cyan/green accent */
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    background: linear-gradient(180deg, rgb(5, 5, 8) 0%, rgb(10, 10, 15) 50%, rgb(15, 15, 20) 100%);
+    min-height: 100vh;
   }
 }
 

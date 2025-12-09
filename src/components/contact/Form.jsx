@@ -29,17 +29,29 @@ export default function Form() {
   } = useForm();
 
   const sendEmail = (params) => {
-    const toastId = toast.loading("Sending your message, please wait...");
+    const toastId = toast.loading("Opening your email client...");
 
-    toast.info(
-      "Form submissions are demo-only here. Please checkout the final code repo to enable it. If you want to connect you can reach out to me via codebucks27@gmail.com.",
-      {
-        id: toastId,
-      }
+    // Create mailto link
+    const subject = encodeURIComponent(`Portfolio Contact from ${params.from_name}`);
+    const body = encodeURIComponent(
+      `Name: ${params.from_name}\nEmail: ${params.reply_to}\n\nMessage:\n${params.message}`
     );
+    const mailtoLink = `mailto:singhdivyanshu105@gmail.com?subject=${subject}&body=${body}`;
 
-    // comment out the above toast.info and uncomment the below code to enable emailjs
+    // Open mailto
+    window.location.href = mailtoLink;
 
+    setTimeout(() => {
+      toast.success(
+        "Email client opened! If you prefer, you can also reach me at singhdivyanshu105@gmail.com or call +91-9005352087",
+        {
+          id: toastId,
+          duration: 8000,
+        }
+      );
+    }, 1000);
+
+    // Uncomment below to use EmailJS instead (requires setup)
     // emailjs
     //   .send(
     //     process.env.NEXT_PUBLIC_SERVICE_ID,
@@ -48,7 +60,7 @@ export default function Form() {
     //     {
     //       publicKey: process.env.NEXT_PUBLIC_PUBLIC_KEY,
     //       limitRate: {
-    //         throttle: 5000, // you can not send more then 1 email per 5 seconds
+    //         throttle: 5000,
     //       },
     //     }
     //   )
@@ -62,7 +74,6 @@ export default function Form() {
     //       );
     //     },
     //     (error) => {
-    //       // console.log("FAILED...", error.text);
     //       toast.error(
     //         "There was an error sending your message, please try again later!",
     //         {
@@ -75,7 +86,7 @@ export default function Form() {
 
   const onSubmit = (data) => {
     const templateParams = {
-      to_name: "CodeBucks",
+      to_name: "Divyanshu Singh",
       from_name: data.name,
       reply_to: data.email,
       message: data.message,
